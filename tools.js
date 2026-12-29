@@ -80,4 +80,13 @@ const TOOLS = [
     by: "geek software GmbH",
     art: "art/pdf24.svg",
   },
+  {
+    name: "Excalidraw",
+    description: "A whiteboard for quick sketches and diagrams that look hand-drawn. It saves in your browser, and you can share a link to draw together.",
+    url: "https://excalidraw.com",
+    color: "#dcd8fa",
+    ink: "#1d1743",
+    by: "the Excalidraw team",
+    art: "art/excalidraw.svg",
+  },
 ];
