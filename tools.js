@@ -71,4 +71,13 @@ const TOOLS = [
     by: "Corentin Thomasset",
     art: "art/it-tools.svg",
   },
+  {
+    name: "PDF24 Tools",
+    description: "Merge, split, compress, convert or sign PDFs for free. Most tools upload your file to PDF24's servers, which delete it within an hour of its last use.",
+    url: "https://tools.pdf24.org",
+    color: "#f6d5d0",
+    ink: "#2b0d0a",
+    by: "geek software GmbH",
+    art: "art/pdf24.svg",
+  },
 ];
