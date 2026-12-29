@@ -1,0 +1,6 @@
+{
+  "name": "tools-laendrun-ch",
+  "compatibility_date": "2026-12-28",
+  "assets": { "directory": "." },
+  "routes": [{ "pattern": "tools.laendrun.ch", "custom_domain": true }]
+}
