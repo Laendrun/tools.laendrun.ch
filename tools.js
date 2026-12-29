@@ -43,4 +43,13 @@ const TOOLS = [
     ink: "#ffffff",
     art: "art/music-ids.svg",
   },
+  {
+    name: "Game Vault",
+    description: "Browse my board and card games by number of players and play time, then open the rules. Many have a short summary of the key ones.",
+    url: "https://games.laendrun.ch",
+    color: "#ff7a33",
+    ink: "#2b1000",
+    note: "In French",
+    art: "art/game-vault.svg",
+  },
 ];
