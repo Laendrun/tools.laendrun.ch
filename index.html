@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laendrun Tools</title>
+<meta name="description" content="Small web tools built by Laendrun: a score keeper and scanners for music card games.">
+<meta property="og:title" content="Laendrun Tools">
+<meta property="og:description" content="A score keeper and scanners for music card games.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/gabarito-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div>
+    <h1>Laendrun Tools</h1>
+    <p>Small things I built for myself.</p>
+  </div>
+  <input id="search" type="search" placeholder="Search tools" aria-label="Search tools" autocomplete="off" hidden>
+</header>
+<main>
+  <ul id="tools"></ul>
+  <p id="empty" role="status" hidden>No tool matches that search.</p>
+  <noscript><p>The list of tools needs JavaScript.</p></noscript>
+</main>
+<footer><a href="https://github.com/Laendrun">Laendrun on GitHub</a></footer>
+<script src="tools.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
