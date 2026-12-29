@@ -52,4 +52,13 @@ const TOOLS = [
     note: "In French",
     art: "art/game-vault.svg",
   },
+  {
+    name: "Ma bibliothèque",
+    description: "Track the books you want to read, are reading or have finished. Each year gets its own bookcase that fills up as you read. You need an invite code to sign up.",
+    url: "https://books.laendrun.ch",
+    color: "#0f625f",
+    ink: "#ffffff",
+    note: "In French",
+    art: "art/books.svg",
+  },
 ];
