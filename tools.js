@@ -6,6 +6,7 @@
 // color        card background
 // ink          text colour on that background
 // note         optional, small line such as the language
+// by           optional, the author when it isn't mine; the card then goes under “Made by others”
 // art          optional picture in art/ (without one, the card shows the first letter)
 
 const TOOLS = [
@@ -60,5 +61,14 @@ const TOOLS = [
     ink: "#ffffff",
     note: "In French",
     art: "art/books.svg",
+  },
+  {
+    name: "IT Tools",
+    description: "A big collection of small tools for developers: converters, generators, formatters and more. Not one of mine, but too good to rebuild.",
+    url: "https://it-tools.tech",
+    color: "#dfe4e8",
+    ink: "#14171a",
+    by: "Corentin Thomasset",
+    art: "art/it-tools.svg",
   },
 ];
