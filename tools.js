@@ -35,4 +35,12 @@ const TOOLS = [
     note: "In French",
     art: "art/scan-devine.svg",
   },
+  {
+    name: "Music IDs",
+    description: "Look up a song and find its ID on streaming services, Hitster cards and Shazam game cards. If one is missing, propose it.",
+    url: "https://music.laendrun.ch",
+    color: "#2456e0",
+    ink: "#ffffff",
+    art: "art/music-ids.svg",
+  },
 ];
