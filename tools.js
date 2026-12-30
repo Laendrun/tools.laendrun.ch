@@ -91,7 +91,7 @@ const TOOLS = [
   },
   {
     name: "SwissTransfer",
-    description: "Send files that are too big for an email by sharing a download link. This is my own space on the service, so it asks for a login.",
+    description: "Send files that are too big for an email by sharing a download link. No account needed.",
     url: "https://swisstransfer.laendrun.ch",
     color: "#cde3ea",
     ink: "#0c2830",
