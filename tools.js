@@ -89,4 +89,22 @@ const TOOLS = [
     by: "the Excalidraw team",
     art: "art/excalidraw.svg",
   },
+  {
+    name: "SwissTransfer",
+    description: "Send files that are too big for an email by sharing a download link. No account needed.",
+    url: "https://swisstransfer.laendrun.ch",
+    color: "#cde3ea",
+    ink: "#0c2830",
+    by: "Infomaniak",
+    art: "art/swisstransfer.svg",
+  },
+  {
+    name: "kPaste",
+    description: "Share a password or a private message with an encrypted link. It expires after the time you choose, or as soon as it has been read.",
+    url: "https://kpaste.laendrun.ch",
+    color: "#cde8d9",
+    ink: "#0a2e20",
+    by: "Infomaniak",
+    art: "art/kpaste.svg",
+  },
 ];
