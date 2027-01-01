@@ -60,13 +60,13 @@ const STORIES = {
   },
 
   "scan-devine": {
-    intro: "The same idea as Hitster Companion, for the Shazam card game. Its cards have a code of their own, so it needed its own scanner.",
+    intro: "We were given a game whose cards could no longer be scanned. This makes them work again.",
     sections: [
       {
         title: "Why I built it",
         text: [
-          "After Hitster, I wanted the same thing for the Shazam game: scan a card, then open the song in YouTube Music or Spotify.",
-          "Its cards don't have a normal QR code, though. Theirs is round, so I had to rebuild a scanner for it.",
+          "We received the Shazam board game as a gift. You're meant to scan the code on each card with the Shazam app, but the app no longer had a way to scan those codes.",
+          "So I rebuilt a scanner for them. And as with Hitster Companion, you can open the song in YouTube Music or Spotify.",
         ],
       },
       {
