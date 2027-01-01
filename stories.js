@@ -135,7 +135,7 @@ const STORIES = {
       {
         title: "Still growing",
         text: [
-          "Rewriting the rules of a game takes time, so there are more games to come.",
+          "Rewriting the rules of a game takes time, so I add them little by little. The rest of my games will follow, and maybe some that we borrow from the library.",
         ],
       },
     ],
