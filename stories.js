@@ -114,9 +114,15 @@ const STORIES = {
     intro: "The board and card games we have at home, with their rules.",
     sections: [
       {
+        title: "Why I built it",
+        text: [
+          "I wanted to store the rules of our games in a format that's easy to share. Cooklang does that for recipes: each one is a simple text file that anyone can read. I wanted the same for game rules, so I made a format for them, called Tabula.",
+        ],
+      },
+      {
         title: "How it works",
         text: [
-          "Each game is a plain text file, written in a format I made for game rules, called Tabula. The whole site is generated from those files.",
+          "Each game is one text file, and the whole site is generated from those files.",
           "Because the format knows about player counts, variants and extensions, a page can show only the rules that matter for the game you're about to play.",
         ],
       },
