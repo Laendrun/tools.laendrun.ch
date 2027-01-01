@@ -9,6 +9,7 @@
 // ink          text colour on that background
 // note         optional, small line such as the language
 // by           optional, the author when it isn't mine; the card then goes under “Made by others”
+// story        optional, the key of its story in stories.js; the card then links to it
 // art          optional picture in art/ (without one, the card shows the first letter)
 
 const TOOLS = [
@@ -20,6 +21,7 @@ const TOOLS = [
     url: "https://tally.laendrun.ch",
     color: "#14171a",
     ink: "#ffffff",
+    story: "tally",
     art: "art/tally.svg",
   },
   {
@@ -31,6 +33,7 @@ const TOOLS = [
     color: "#ff5c93",
     ink: "#2a0413",
     note: "In French",
+    story: "hitster",
     art: "art/hitster.svg",
   },
   {
@@ -42,6 +45,7 @@ const TOOLS = [
     color: "#f5c800",
     ink: "#221b00",
     note: "In French",
+    story: "scan-devine",
     art: "art/scan-devine.svg",
   },
   {
@@ -52,6 +56,7 @@ const TOOLS = [
     url: "https://music.laendrun.ch",
     color: "#2456e0",
     ink: "#ffffff",
+    story: "music-ids",
     art: "art/music-ids.svg",
   },
   {
@@ -63,6 +68,7 @@ const TOOLS = [
     color: "#ff7a33",
     ink: "#2b1000",
     note: "In French",
+    story: "game-vault",
     art: "art/game-vault.svg",
   },
   {
@@ -74,6 +80,7 @@ const TOOLS = [
     color: "#0f625f",
     ink: "#ffffff",
     note: "In French",
+    story: "books",
     art: "art/books.svg",
   },
   {

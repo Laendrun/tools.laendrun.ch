@@ -13,10 +13,9 @@ function make(tag, className, text) {
 }
 
 function card(tool) {
-  const link = make("a", "card");
-  link.href = tool.url;
-  link.style.setProperty("--card", tool.color);
-  link.style.setProperty("--card-ink", tool.ink);
+  const box = make("div", "card");
+  box.style.setProperty("--card", tool.color);
+  box.style.setProperty("--card-ink", tool.ink);
 
   const art = make("div", "art");
   if (tool.art) {
@@ -31,7 +30,12 @@ function card(tool) {
   }
 
   const text = make("div", "text");
-  text.append(make("h2", "", tool.name), make("p", "", tool.description));
+  // The link in the title stretches over the whole card (see style.css).
+  const title = make("h2");
+  const link = make("a", "open", tool.name);
+  link.href = tool.url;
+  title.append(link);
+  text.append(title, make("p", "", tool.description));
   if (tool.tags?.length) {
     const tags = make("div", "tags");
     tags.append(...tool.tags.map((tag) => make("span", "", tag)));
@@ -44,10 +48,16 @@ function card(tool) {
   const note = [tool.by && `By ${tool.by}`, tool.note].filter(Boolean).join(" · ");
   if (note) foot.append(make("span", "", note));
   text.append(foot);
+  if (tool.story) {
+    const story = make("a", "story-link", "The story");
+    story.href = `story.html?tool=${tool.story}`;
+    story.ariaLabel = `The story behind ${tool.name}`;
+    text.append(story);
+  }
 
-  link.append(art, text);
+  box.append(art, text);
   const item = make("li");
-  item.append(link);
+  item.append(box);
   return item;
 }
 
