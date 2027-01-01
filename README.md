@@ -9,6 +9,11 @@ Edit `tools.js`. Each tool is one block; the fields are explained at the top of 
 Pictures go in `art/` as SVG (360 x 320 works well) and are optional.
 A search box and filter buttons appear by themselves from seven tools on. The buttons are the tags that at least two tools share.
 
+## Add or change a story
+
+A card with a `story` key links to `story.html?tool=<key>`, which tells why the tool exists.
+The texts are in `stories.js` and the screenshots in `stories/`. Use sample data in the screenshots, because the site is public.
+
 ## Look at it locally
 
 Open `index.html` in a browser.
