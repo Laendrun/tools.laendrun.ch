@@ -2,7 +2,7 @@
 // The key is the `story` value of the tool in tools.js, which also gives the name, colours and picture.
 //
 // intro     one or two sentences at the top of the page
-// sections  a heading and its paragraphs
+// sections  a heading and its paragraphs, where [words](https://address) makes a link
 // shots     screenshots in stories/: file, width, height, and a caption that also describes the picture
 
 const STORIES = {
@@ -122,7 +122,7 @@ const STORIES = {
       {
         title: "How it works",
         text: [
-          "Each game is one text file, and the whole site is generated from those files.",
+          "Each game is one text file, and the whole site is generated from those files. Tabula's specification and its tools are [on GitHub](https://github.com/Laendrun/tabula).",
           "Because the format knows about player counts, variants and extensions, a page can show only the rules that matter for the game you're about to play.",
         ],
       },

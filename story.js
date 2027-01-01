@@ -13,6 +13,16 @@ function link(className, text, href) {
   return node;
 }
 
+// A paragraph, with [words](address) turned into links.
+function paragraph(text) {
+  const node = make("p");
+  for (const part of text.split(/(\[[^\]]+\]\([^)]+\))/)) {
+    const found = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
+    node.append(found ? link("", found[1], found[2]) : part);
+  }
+  return node;
+}
+
 function colored(node, tool) {
   node.style.setProperty("--card", tool.color);
   node.style.setProperty("--card-ink", tool.ink);
@@ -51,7 +61,7 @@ function show(tool, story) {
 
   const text = make("div", "story-text");
   for (const { title, text: paragraphs } of story.sections) {
-    text.append(make("h2", "", title), ...paragraphs.map((p) => make("p", "", p)));
+    text.append(make("h2", "", title), ...paragraphs.map(paragraph));
   }
   const shots = make("div", "shots");
   shots.append(...story.shots.map(shot));

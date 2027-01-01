@@ -58,6 +58,7 @@ footer a{display:inline-block;padding-block:10px;color:inherit}
 .story-text h2{font-size:26px}
 .story-text h2:not(:first-child){margin-top:36px}
 .story-text p{margin:12px 0 0}
+.story-text a{color:inherit;text-underline-offset:3px}
 .shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:24px 20px;align-items:start}
 figure{max-width:320px;margin:0}
 figure.wide{grid-column:1/-1;max-width:none}
