@@ -84,6 +84,16 @@ const TOOLS = [
     art: "art/books.svg",
   },
   {
+    name: "Things I find interesting",
+    description: "Projects made by others that I think are worth a look, such as a format for recipes and networks that work without the internet.",
+    tags: ["links"],
+    keywords: "discover favourites bookmarks cooklang reticulum découvertes favoris liens",
+    url: "https://tools.laendrun.ch/finds",
+    color: "#5b2bd1",
+    ink: "#ffffff",
+    art: "art/finds.svg",
+  },
+  {
     name: "IT Tools",
     description: "A big collection of small tools for developers: converters, generators, formatters and more. Not one of mine, but too good to rebuild.",
     tags: ["developer", "converter"],
