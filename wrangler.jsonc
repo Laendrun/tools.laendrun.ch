@@ -1,7 +1,18 @@
 {
   "name": "tools-laendrun-ch",
+  "main": "worker.js",
   "compatibility_date": "2026-12-28",
-  "assets": { "directory": "." },
+  // Files come first. worker.js only answers addresses that match no file, which is /api/.
+  "assets": { "directory": ".", "binding": "ASSETS" },
+  // A database that small tools share. Each one puts its name in front of its tables, as in "finds".
+  "d1_databases": [
+    { "binding": "DB", "database_name": "toolbox", "database_id": "REPLACE_WITH_TOOLBOX_ID" }
+  ],
+  // Sign-in attempts on /admin, per minute, for each visitor address.
+  "ratelimits": [
+    { "name": "LOGIN_LIMIT", "namespace_id": "1401", "simple": { "limit": 10, "period": 60 } }
+  ],
+  // Previews of a branch get no database, so they can't change the real one.
   "previews": {},
   "routes": [{ "pattern": "tools.laendrun.ch", "custom_domain": true }]
 }

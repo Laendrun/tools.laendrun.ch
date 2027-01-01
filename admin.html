@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Edit my finds · Laendrun Tools</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <nav class="back"><a href="finds">← See the page</a><button id="logout" type="button" hidden>Sign out</button></nav>
+  <main id="admin">
+    <form id="login" hidden>
+      <h1>Edit my finds</h1>
+      <input type="text" name="username" value="admin" autocomplete="username" hidden>
+      <label>Password <input type="password" name="password" autocomplete="current-password" required></label>
+      <button class="main">Sign in</button>
+      <p class="error" role="alert"></p>
+    </form>
+
+    <div id="editor" hidden>
+      <form id="form" novalidate>
+        <h1 id="form-title" tabindex="-1">Add a find</h1>
+        <label>Link <input name="url" inputmode="url" autocapitalize="none" autocomplete="off" spellcheck="false" placeholder="https://"></label>
+        <label>Name <input name="name" maxlength="80" autocomplete="off"></label>
+        <label>Why it's interesting <textarea name="description" rows="4" maxlength="600"></textarea></label>
+        <label>Tags, separated by commas <input name="tags" autocapitalize="none" autocomplete="off" placeholder="open format, network"></label>
+        <fieldset id="colors">
+          <legend>Colour</legend>
+        </fieldset>
+        <div class="buttons">
+          <button class="main">Publish</button>
+          <button id="cancel" type="button" hidden>Cancel</button>
+        </div>
+        <p class="error" role="alert"></p>
+      </form>
+      <section id="preview" aria-label="Preview">
+        <h2>Preview</h2>
+        <div></div>
+      </section>
+      <section id="published">
+        <h2>On the page now</h2>
+        <p id="done" role="status"></p>
+        <ul id="entries"></ul>
+      </section>
+    </div>
+    <noscript>
+      <p>This page needs JavaScript.</p>
+    </noscript>
+  </main>
+  <script src="find-card.js"></script>
+  <script src="admin.js"></script>
+</body>
+
+</html>
