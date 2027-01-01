@@ -7,15 +7,16 @@ There is no build step and no dependency.
 
 Edit `tools.js`. Each tool is one block; the fields are explained at the top of the file.
 Pictures go in `art/` as SVG (360 x 320 works well) and are optional.
-A search box appears by itself from seven tools on.
+A search box and filter buttons appear by themselves from seven tools on. The buttons are the tags that at least two tools share.
 
 ## Look at it locally
 
 Open `index.html` in a browser.
 
-## Publish on Cloudflare Pages
+## Publishing
 
-Connect the repository with no build command and `/` as the output directory,
-or upload the folder. Then add `tools.laendrun.ch` under the project's custom domains.
+Cloudflare publishes the site as a Worker that only serves these files. `wrangler.jsonc` holds the name,
+the folder and the tools.laendrun.ch domain. `.assetsignore` lists the files that stay out of the public site.
+Every push to `main` goes live.
 
 The font is Gabarito, under the SIL Open Font License (`fonts/OFL.txt`).
